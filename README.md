@@ -2,6 +2,10 @@
 
 Z → μμ, H → ZZ* → 4ℓ and H → γγ with the 13 TeV ATLAS Open Data.
 
+![Z peak fit, H → ZZ* → 4ℓ stacked plot, H → γγ signal-plus-background fit](docs/preview.png)
+
+Run them in your browser, nothing to install: [![Open Find_the_Z in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-yuken/atlas-open-data-analysis/blob/main/Find_the_Z.ipynb) (Z → μμ, the quickest)
+
 These are my worked copies of three tutorial notebooks from the [ATLAS Open Data notebook collection](https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata) (`13-TeV-examples/uproot_python`). The tutorial text and most of the code are ATLAS's. What I added or changed is listed below. My answers to the tutorial questions are written inline in colour, mostly in Chinese.
 
 这是我做过的三个 ATLAS 开放数据教程 notebook。教程正文和大部分代码来自 ATLAS 官方，我自己添加和修改的部分列在下面；对教程问题的回答直接写在 notebook 里（彩色文字，多为中文）。
@@ -10,9 +14,9 @@ These are my worked copies of three tutorial notebooks from the [ATLAS Open Data
 
 | Notebook | Physics | What I added or changed |
 |---|---|---|
-| [`Find_the_Z.ipynb`](Find_the_Z.ipynb) | Di-muon invariant mass and the Z peak | A Breit-Wigner plus linear-background fit to the 80–102 GeV window (`scipy.optimize.curve_fit`, √N errors) and a plot of the fit; answers to the hand calculations and concept questions |
-| [`HZZAnalysis.ipynb`](HZZAnalysis.ipynb) | H → ZZ* → 4ℓ: cuts, Monte Carlo weighting, stacked data/MC plot | Comments on the trigger, lepton-type and weighting steps; the printed per-file event counts now add up all batches of a file and tell data from MC by the sample key (the original test on the file name treated every file as data, because every URL contains `opendata`) |
-| [`HyyAnalysis.ipynb`](HyyAnalysis.ipynb) | H → γγ: photon selection, signal-plus-background fit | The barrel/end-cap transition cut now excludes 1.37 < \|η\| < 1.52 (in the version I started from, the inequality signs made the condition always true); background polynomial orders 2 to 5 compared; a second selection modelled on the 2018 ATLAS H → γγ measurement (tight isolation flag, \|η\| < 2.37, pT/mγγ > 0.35 and 0.25, 105 < mγγ < 160 GeV) |
+| [`Find_the_Z.ipynb`](Find_the_Z.ipynb)<br>[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-yuken/atlas-open-data-analysis/blob/main/Find_the_Z.ipynb) | Di-muon invariant mass and the Z peak | A Breit-Wigner plus linear-background fit to the 80–102 GeV window (`scipy.optimize.curve_fit`, √N errors) and a plot of the fit; answers to the hand calculations and concept questions |
+| [`HZZAnalysis.ipynb`](HZZAnalysis.ipynb)<br>[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-yuken/atlas-open-data-analysis/blob/main/HZZAnalysis.ipynb) | H → ZZ* → 4ℓ: cuts, Monte Carlo weighting, stacked data/MC plot | Comments on the trigger, lepton-type and weighting steps; the printed per-file event counts now add up all batches of a file and tell data from MC by the sample key (the original test on the file name treated every file as data, because every URL contains `opendata`) |
+| [`HyyAnalysis.ipynb`](HyyAnalysis.ipynb)<br>[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-yuken/atlas-open-data-analysis/blob/main/HyyAnalysis.ipynb) | H → γγ: photon selection, signal-plus-background fit | The barrel/end-cap transition cut now excludes 1.37 < \|η\| < 1.52 (in the version I started from, the inequality signs made the condition always true); background polynomial orders 2 to 5 compared; a second selection modelled on the 2018 ATLAS H → γγ measurement (tight isolation flag, \|η\| < 2.37, pT/mγγ > 0.35 and 0.25, 105 < mγγ < 160 GeV) |
 
 `HyyAnalysis-Fit-Images/` holds the fit plots and screenshots that `HyyAnalysis.ipynb` refers to.
 
